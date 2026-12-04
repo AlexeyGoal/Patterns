@@ -1,0 +1,300 @@
+[
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "GET /api/formats -> 200",
+    "source": "web",
+    "details": {
+      "method": "GET",
+      "path": "/api/formats",
+      "endpoint": "get_report_formats",
+      "status_code": 200,
+      "duration_ms": 0.22,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "CRUD",
+    "operation": "CREATE",
+    "status": "SUCCESS",
+    "entity_type": "group",
+    "entity_code": "3c6e7f88-a02a-463d-8e35-9125e36c468b",
+    "message": "Создана сущность типа 'group'",
+    "source": "entity_service",
+    "details": {
+      "name": "Группа аудита"
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "POST /api/entities/group -> 200",
+    "source": "web",
+    "details": {
+      "method": "POST",
+      "path": "/api/entities/group",
+      "endpoint": "create_entity",
+      "status_code": 200,
+      "duration_ms": 1.93,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "CRUD",
+    "operation": "READ",
+    "status": "SUCCESS",
+    "entity_type": "group",
+    "entity_code": "3c6e7f88-a02a-463d-8e35-9125e36c468b",
+    "message": "Получена сущность типа 'group'",
+    "source": "entity_service",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "GET /api/entities/group/3c6e7f88-a02a-463d-8e35-9125e36c468b -> 200",
+    "source": "web",
+    "details": {
+      "method": "GET",
+      "path": "/api/entities/group/3c6e7f88-a02a-463d-8e35-9125e36c468b",
+      "endpoint": "get_entity",
+      "status_code": 200,
+      "duration_ms": 0.92,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "CRUD",
+    "operation": "READ",
+    "status": "SUCCESS",
+    "entity_type": "group",
+    "entity_code": "3c6e7f88-a02a-463d-8e35-9125e36c468b",
+    "message": "Получена сущность типа 'group'",
+    "source": "entity_service",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "CRUD",
+    "operation": "UPDATE",
+    "status": "SUCCESS",
+    "entity_type": "group",
+    "entity_code": "3c6e7f88-a02a-463d-8e35-9125e36c468b",
+    "message": "Изменена сущность типа 'group'",
+    "source": "entity_service",
+    "details": {
+      "name": "Группа аудита (изменена)",
+      "changes": {
+        "name": {
+          "before": "Группа аудита",
+          "after": "Группа аудита (изменена)"
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "PUT /api/entities/group/3c6e7f88-a02a-463d-8e35-9125e36c468b -> 200",
+    "source": "web",
+    "details": {
+      "method": "PUT",
+      "path": "/api/entities/group/3c6e7f88-a02a-463d-8e35-9125e36c468b",
+      "endpoint": "update_entity",
+      "status_code": 200,
+      "duration_ms": 2.15,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "CRUD",
+    "operation": "READ",
+    "status": "SUCCESS",
+    "entity_type": "group",
+    "entity_code": "3c6e7f88-a02a-463d-8e35-9125e36c468b",
+    "message": "Получена сущность типа 'group'",
+    "source": "entity_service",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "CRUD",
+    "operation": "DELETE",
+    "status": "SUCCESS",
+    "entity_type": "group",
+    "entity_code": "3c6e7f88-a02a-463d-8e35-9125e36c468b",
+    "message": "Удалена сущность типа 'group'",
+    "source": "entity_service",
+    "details": {
+      "name": "Группа аудита (изменена)"
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "DELETE /api/entities/group/3c6e7f88-a02a-463d-8e35-9125e36c468b -> 200",
+    "source": "web",
+    "details": {
+      "method": "DELETE",
+      "path": "/api/entities/group/3c6e7f88-a02a-463d-8e35-9125e36c468b",
+      "endpoint": "delete_entity",
+      "status_code": 200,
+      "duration_ms": 2.32,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "CRUD",
+    "operation": "CREATE",
+    "status": "FAILURE",
+    "entity_type": "group",
+    "entity_code": "",
+    "message": "Ошибка создания сущности: Error: Inccorect argument! name\nname must not be empty",
+    "source": "entity_service",
+    "details": {
+      "payload": {
+        "name": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "FAILURE",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "POST /api/entities/group -> 400",
+    "source": "web",
+    "details": {
+      "method": "POST",
+      "path": "/api/entities/group",
+      "endpoint": "create_entity",
+      "status_code": 400,
+      "duration_ms": 1.22,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WAREHOUSE",
+    "operation": "CREATE",
+    "status": "SUCCESS",
+    "entity_type": "storage",
+    "entity_code": "3bca5832-a429-4417-ad90-42983bb47132",
+    "message": "Создана сущность типа 'storage'",
+    "source": "entity_service",
+    "details": {
+      "name": "Склад аудита"
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "POST /api/entities/storage -> 200",
+    "source": "web",
+    "details": {
+      "method": "POST",
+      "path": "/api/entities/storage",
+      "endpoint": "create_entity",
+      "status_code": 200,
+      "duration_ms": 1.68,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WAREHOUSE",
+    "operation": "READ",
+    "status": "SUCCESS",
+    "entity_type": "storage",
+    "entity_code": "3bca5832-a429-4417-ad90-42983bb47132",
+    "message": "Получена сущность типа 'storage'",
+    "source": "entity_service",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-11-28T22:02:46",
+    "category": "WAREHOUSE",
+    "operation": "UPDATE",
+    "status": "SUCCESS",
+    "entity_type": "storage",
+    "entity_code": "3bca5832-a429-4417-ad90-42983bb47132",
+    "message": "Изменена сущность типа 'storage'",
+    "source": "entity_service",
+    "details": {
+      "name": "Склад аудита",
+      "changes": {
+        "address": {
+          "before": "ул. Аудитная, 1",
+          "after": "ул. Аудитная, 2"
+        }
+      }
+    }
+  }
+  
+]
