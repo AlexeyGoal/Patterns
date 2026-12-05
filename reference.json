@@ -5,7 +5,7 @@
   "group": {
     "$type": "nomenclature_group_model",
     "name": "Бакалея",
-    "id": "0c8467c0-5d90-41b5-aebd-e288e0bd2b69"
+    "id": "f3f7055e-8692-4b03-b709-b0a43497cd99"
   },
   "range": {
     "$type": "range_model",
@@ -16,9 +16,9 @@
       "name": "грамм",
       "conversion_factor": 1,
       "base_range": null,
-      "id": "a53052fa-0be6-4fc5-8585-201a538f3e08"
+      "id": "bf37012b-0005-4d48-b9c7-b09e689fe871"
     },
-    "id": "57830113-c73b-46e6-a5e5-7671e1813876"
+    "id": "d1041372-3f70-420b-af3d-3b8aaa81871b"
   },
-  "id": "03418c64-ab9d-46fb-a3ab-712c5b95a363"
+  "id": "4f263141-3ae4-42da-ad50-92006ff5145d"
 }
