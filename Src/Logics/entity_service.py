@@ -1,7 +1,9 @@
+from Src.Core.abstract_subject import abstract_subject
 from Src.Core.entity import entity
 from Src.Core.exception import arguments_exception
 from Src.Core.log_type import log_category, log_operation, log_status
 from Src.Core.validator import operation_exception
+from Src.Dtos.entity_event_dto import entity_event_dto
 from Src.Dtos.filter_dto import filter_dto
 from Src.Dtos.log_event_dto import log_event_dto
 from Src.Logics.deserialize_service import deserialize_service
@@ -12,14 +14,18 @@ from Src.Logics.entity_store import entity_store
 from Src.Logics.filter_prototype import filter_prototype
 from Src.Logics.logging_service import logging_service
 from Src.Logics.osv_service import osv_service
+from Src.Logics.recipe_cleanup_observer import recipe_cleanup_observer
 from Src.Logics.serialize_factory import serialize_factory
 from Src.Logics.storage_manager import storage_manager
 
 
 """
 Сервис CRUD-операций над доменными сущностями.
+
+Является субъектом шаблона «Наблюдатель»: после удаления сущности
+рассылает событие подписанным наблюдателям.
 """
-class entity_service:
+class entity_service(abstract_subject):
 
     def __init__(
         self,
@@ -27,6 +33,7 @@ class entity_service:
         logger: logging_service = None,
     ):
 
+        super().__init__()
         self.__manager = manager if manager is not None else storage_manager()
         self.__logger = logger if logger is not None else logging_service()
         self.__store = entity_store(self.__manager)
@@ -42,6 +49,9 @@ class entity_service:
         self.__references = entity_references(self.__registry, self.__store)
         self.__prototype = filter_prototype(source=self.__store.values)
         self.__osv = osv_service(self.__manager, self.__prototype)
+
+        # Очистка состава рецептов при удалении номенклатуры
+        self.attach(recipe_cleanup_observer(self.__store, self.__logger))
 
 
     # Поддерживаемые сервисом типы сущностей
@@ -342,6 +352,15 @@ class entity_service:
 
             self.__store.remove(normalized_type, existing)
             result = self.__mapper.to_dto(existing)
+
+            # После успешного удаления сообщаем наблюдателям, например
+            # наблюдателю очистки состава рецептов от удаленной номенклатуры.
+            self.notify(entity_event_dto(
+                operation=log_operation.DELETE,
+                entity_type=normalized_type,
+                item=existing,
+                source="entity_service",
+            ))
 
         except Exception as ex:
             self.__log(

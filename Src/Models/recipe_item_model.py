@@ -104,6 +104,24 @@ class recipe_item_model(entity):
             self.__items.remove(item)
 
 
+    """Рекурсивное удаление позиций с указанным наименованием"""
+    def remove_items_by_name(self, name: str) -> int:
+
+        normalized = str(name or "").strip().casefold()
+        removed = 0
+
+        for item in list(self.__items):
+
+            if item.name.strip().casefold() == normalized:
+                self.__items.remove(item)
+                removed += 1
+                continue
+
+            removed += item.remove_items_by_name(name)
+
+        return removed
+
+
     """Рекурсивный расчёт веса позиции"""
     def calculate_weight(self):
 

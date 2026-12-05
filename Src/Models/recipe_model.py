@@ -131,6 +131,27 @@ class recipe_model(entity):
             self.__sub_recipes.remove(recipe)
 
 
+    """Рекурсивное удаление позиций с указанным наименованием из рецепта"""
+    def remove_items_by_name(self, name: str) -> int:
+
+        normalized = str(name or "").strip().casefold()
+        removed = 0
+
+        for item in list(self.__items):
+
+            if item.name.strip().casefold() == normalized:
+                self.__items.remove(item)
+                removed += 1
+                continue
+
+            removed += item.remove_items_by_name(name)
+
+        for sub_recipe in self.__sub_recipes:
+            removed += sub_recipe.remove_items_by_name(name)
+
+        return removed
+
+
     """Расчёт веса нетто (рекурсивная сумма весов всех ингредиентов, полуфабрикатов и вложенных карт без упаковки)"""
     @property
     def net_weight(self):

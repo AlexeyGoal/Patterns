@@ -295,6 +295,246 @@
         }
       }
     }
+  },
+  {
+    "timestamp": "2026-12-05T10:20:13",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:20:13",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:24:47",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:24:47",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:30:05",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:30:05",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:30:13",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:30:13",
+    "category": "SETTINGS",
+    "operation": "LOAD",
+    "status": "SUCCESS",
+    "entity_type": "settings",
+    "entity_code": "",
+    "message": "Настройки загружены из файла settings.json",
+    "source": "settings_manager",
+    "details": {
+      "file": "settings.json",
+      "loaded": true
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:31:20",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "GET /api/formats -> 200",
+    "source": "web",
+    "details": {
+      "method": "GET",
+      "path": "/api/formats",
+      "endpoint": "get_report_formats",
+      "status_code": 200,
+      "duration_ms": 0.41,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:31:20",
+    "category": "CRUD",
+    "operation": "READ",
+    "status": "SUCCESS",
+    "entity_type": "nomenclature",
+    "entity_code": "",
+    "message": "Получен список сущностей типа 'nomenclature'",
+    "source": "entity_service",
+    "details": {
+      "count": 17
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:31:20",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "GET /api/nomenclature -> 200",
+    "source": "web",
+    "details": {
+      "method": "GET",
+      "path": "/api/nomenclature",
+      "endpoint": "list_entities",
+      "status_code": 200,
+      "duration_ms": 5.65,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:31:20",
+    "category": "CRUD",
+    "operation": "READ",
+    "status": "SUCCESS",
+    "entity_type": "recipe",
+    "entity_code": "",
+    "message": "Получен список сущностей типа 'recipe'",
+    "source": "entity_service",
+    "details": {
+      "count": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:31:20",
+    "category": "WEB",
+    "operation": "CALL",
+    "status": "SUCCESS",
+    "entity_type": "",
+    "entity_code": "",
+    "message": "GET /api/recipe -> 200",
+    "source": "web",
+    "details": {
+      "method": "GET",
+      "path": "/api/recipe",
+      "endpoint": "list_entities",
+      "status_code": 200,
+      "duration_ms": 5.07,
+      "remote_addr": "127.0.0.1",
+      "query": ""
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:31:20",
+    "category": "CRUD",
+    "operation": "READ",
+    "status": "SUCCESS",
+    "entity_type": "nomenclature",
+    "entity_code": "61bc932a-731d-4722-9b40-8c6e89d6c4a4",
+    "message": "Получена сущность типа 'nomenclature'",
+    "source": "entity_service",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-05T10:31:20",
+    "category": "CRUD",
+    "operation": "DELETE",
+    "status": "SUCCESS",
+    "entity_type": "recipe",
+    "entity_code": "",
+    "message": "Номенклатура 'Курица (тушка)' удалена из состава рецептов: 1",
+    "source": "recipe_cleanup_observer",
+    "details": {
+      "nomenclature_id": "61bc932a-731d-4722-9b40-8c6e89d6c4a4",
+      "nomenclature_name": "Курица (тушка)",
+      "removed_count": 1,
+      "recipes": [
+        {
+          "id": "cd1aded5-1d1e-40ef-be5b-8b103c59865b",
+          "name": "Суп-лапша домашняя",
+          "removed_items": 1
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-05T10:31:20",
+    "category": "CRUD",
+    "operation": "DELETE",
+    "status": "SUCCESS",
+    "entity_type": "nomenclature",
+    "entity_code": "61bc932a-731d-4722-9b40-8c6e89d6c4a4",
+    "message": "Удалена сущность типа 'nomenclature'",
+    "source": "entity_service",
+    "details": {
+      "name": "Курица (тушка)"
+    }
   }
-  
 ]
